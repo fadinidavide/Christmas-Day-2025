@@ -6,10 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Christmas Days 2026 - Sedici Piadina Bra
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261201@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261201T100000Z
-DTEND:20261201T110000Z
+DTSTART:20261201T090000Z
+DTEND:20261201T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -17,15 +18,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261202@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261202T100000Z
-DTEND:20261202T110000Z
+DTSTART:20261202T090000Z
+DTEND:20261202T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -33,15 +35,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261203@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261203T100000Z
-DTEND:20261203T110000Z
+DTSTART:20261203T090000Z
+DTEND:20261203T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -49,15 +52,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261204@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261204T100000Z
-DTEND:20261204T110000Z
+DTSTART:20261204T090000Z
+DTEND:20261204T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -65,15 +69,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261205@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261205T100000Z
-DTEND:20261205T110000Z
+DTSTART:20261205T090000Z
+DTEND:20261205T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -81,15 +86,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261206@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261206T100000Z
-DTEND:20261206T110000Z
+DTSTART:20261206T090000Z
+DTEND:20261206T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -97,15 +103,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261208@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261208T100000Z
-DTEND:20261208T110000Z
+DTSTART:20261208T090000Z
+DTEND:20261208T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -113,15 +120,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261209@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261209T100000Z
-DTEND:20261209T110000Z
+DTSTART:20261209T090000Z
+DTEND:20261209T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -129,15 +137,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261210@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261210T100000Z
-DTEND:20261210T110000Z
+DTSTART:20261210T090000Z
+DTEND:20261210T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -145,15 +154,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261211@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261211T100000Z
-DTEND:20261211T110000Z
+DTSTART:20261211T090000Z
+DTEND:20261211T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -161,15 +171,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261212@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261212T100000Z
-DTEND:20261212T110000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -177,15 +188,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261213@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261213T100000Z
-DTEND:20261213T110000Z
+DTSTART:20261213T090000Z
+DTEND:20261213T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -193,15 +205,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261215@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261215T100000Z
-DTEND:20261215T110000Z
+DTSTART:20261215T090000Z
+DTEND:20261215T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -209,15 +222,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261216@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261216T100000Z
-DTEND:20261216T110000Z
+DTSTART:20261216T090000Z
+DTEND:20261216T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -225,15 +239,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261217@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261217T100000Z
-DTEND:20261217T110000Z
+DTSTART:20261217T090000Z
+DTEND:20261217T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -241,15 +256,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261218@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261218T100000Z
-DTEND:20261218T110000Z
+DTSTART:20261218T090000Z
+DTEND:20261218T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -257,15 +273,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261219@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261219T100000Z
-DTEND:20261219T110000Z
+DTSTART:20261219T090000Z
+DTEND:20261219T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -273,15 +290,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261220@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261220T100000Z
-DTEND:20261220T110000Z
+DTSTART:20261220T090000Z
+DTEND:20261220T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -289,15 +307,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261221@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261221T100000Z
-DTEND:20261221T110000Z
+DTSTART:20261221T090000Z
+DTEND:20261221T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -305,15 +324,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261222@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261222T100000Z
-DTEND:20261222T110000Z
+DTSTART:20261222T090000Z
+DTEND:20261222T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -321,15 +341,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261223@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261223T100000Z
-DTEND:20261223T110000Z
+DTSTART:20261223T090000Z
+DTEND:20261223T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -337,15 +358,16 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:christmas-days-20261224@sedicipiadinabra.com
 DTSTAMP:20261130T170000Z
-DTSTART:20261224T100000Z
-DTEND:20261224T110000Z
+DTSTART:20261224T090000Z
+DTEND:20261224T100000Z
 SUMMARY:🎄 Christmas Days - Scopri la piada di oggi!
 DESCRIPTION:Apri l'app Sedici Piadina Bra e scopri la piada di oggi
   a prezzo speciale!\nhttps://onelink.to/qyx6q2
@@ -353,7 +375,7 @@ URL:https://onelink.to/qyx6q2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT1H
+TRIGGER:PT0S
 DESCRIPTION:Scopri la piada di oggi a prezzo speciale sull'app!
 END:VALARM
 END:VEVENT
